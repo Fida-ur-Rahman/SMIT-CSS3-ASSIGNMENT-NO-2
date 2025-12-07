@@ -1,0 +1,60 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+}
+
+/* Navbar container */
+.navbar {
+  background-color: #333;
+  height: 60px;
+  line-height: 60px; /* vertically center text */
+  width: 100%;
+  overflow: hidden; /* contain floats */
+}
+
+/* Logo section (left side) */
+.logo {
+  float: left;
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  padding-left: 30px;
+}
+
+/* Navigation links (right side) */
+.nav-links {
+  float: right;
+  list-style: none;
+  margin-right: 30px;
+}
+
+.nav-links li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+/* Hover effect */
+.nav-links li a:hover {
+  background-color: #555;
+}
+
+/* Example page content */
+.content {
+  padding: 40px 30px;
+}
